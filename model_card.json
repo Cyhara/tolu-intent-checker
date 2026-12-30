@@ -1,0 +1,9 @@
+{
+  "name": "Tolu Intent Classifier (Cyhara Fashion)",
+  "version": "1.0.0",
+  "date": "2026-12-30",
+  "framework": "scikit-learn",
+  "task": "intent classification (English + Nigerian Pidgin)",
+  "num_intents": 13,
+  "trained_on": "156 labelled examples across 13 intents (Cyhara Fashion, Day 20)"
+}
